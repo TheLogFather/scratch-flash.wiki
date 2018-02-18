@@ -1,6 +1,6 @@
 Welcome to the scratch-flash wiki! Scratch is known for being buggy. Here are some bugs:
 
-[Scratch CPU inconsistency](https://scratch.mit.edu/discuss/topic/292044/) — the Scratch CPU is inconsistent with a repeated pen and turbo mode.
+[Scratch CPU inconsistency](https://scratch.mit.edu/discuss/topic/292044/) — the Scratch CPU is inconsistent with a repeated pen and turbo mode. The issue is fixed in Scratch 1.4, as the Scratch 1.4 CPU is completely different from the Scratch 2.0 CPU.
 
 [No–refresh to waited broadcast is painfully slow](https://github.com/LLK/scratch-flash/issues/1339)
 
