@@ -1,7 +1,7 @@
 Most users are banned. A ban is permanent.
 
 Ban reasons are usually one of the following:<br>
-1. very stupid (and often ironic; the list of comments that "caused" the ban pretty much looks like spam¹)</br>
+1. very stupid (and often ironic; the list of comments that "caused" the ban pretty much looks like spam¹)<br>
 2. to bypass a ban on the original account (most of the time the original account is banned for 1.)
 
 This makes Scratch extremely unfair. Worse, other users don't know whether users are banned or not, which leads to some questions the banned users can't answer.
@@ -15,11 +15,11 @@ Please be more respectful when posting on Scratch. Continuing to be disrespectfu
 Here are some of the comments that led to this message:
 
 " Just because English is your first language doesn't mean you shouldn't learn it more. Which part of "How much?" you don't understand? " '''(response to an user that doesn't know English well)'''<br>
-" I highly doubt that you don't NOT know English, because you don't understand the phrase "How much?". " '''(see above)'''</br>
+" I highly doubt that you don't NOT know English, because you don't understand the phrase "How much?". " '''(see above)'''<br>
 " Speak English! " '''(the same user spoke a non–English language)'''<br>
-" You just keep spamming... Is your room hot or what? " '''(another user keeps spamming)'''</br>
+" You just keep spamming... Is your room hot or what? " '''(another user keeps spamming)'''<br>
 " Stop f­ucking spamming!!! " '''(see above)'''<br>
-" This is not funny, you liar. " '''(the person that doesn't know English well lied that the comment two above is funny)'''</br>
+" This is not funny, you liar. " '''(the person that doesn't know English well lied that the comment two above is funny)'''<br>
 " Learn what "started" means, and everyone knows it's fu­cking obvious you're stupid! " '''(the another user misused "started")'''<br>
 - Feb. 14, 2018, 9:25 a.m.
 
@@ -27,7 +27,7 @@ Please be more respectful to others when posting on Scratch. Read the Community 
 
 Here are some of the comments that <span style="color:#FF0000">led to this message</span>:
 
-" I hate that you use the cool spelling of Mac - reported. This annoys Windows and/or Linux fans. It's visible in thumbnail and inside code. " '''(self explanatory; original project is [https://scratch.mit.edu/projects/164262256/ here])'''</br>
+" I hate that you use the cool spelling of Mac - reported. This annoys Windows and/or Linux fans. It's visible in thumbnail and inside code. " '''(self explanatory; original project is [https://scratch.mit.edu/projects/164262256/ here])'''<br>
 - Jan. 14, 2018, 3:48 p.m.
 
 Thanks for the report! We checked it out and <span style="color:#FF0000">couldn’t find anything wrong</span> with the content you reported. Please only report projects, comments, profiles, or studios that are mean or inappropriate. Check out the Community Guidelines (linked at the bottom of every page) for help deciding what is or isn't ok for Scratch. - Jan. 14, 2018, 3:48 p.m.
