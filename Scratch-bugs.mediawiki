@@ -10,6 +10,8 @@ Welcome to the scratch-flash wiki! Scratch is known for being buggy. Here are so
 
 [[Bans|Frequent bans]] — bans are way too frequent (normal people get banned), and permanent.
 
+Sometimes '''offline''' Scratch will scream about the file limit.
+
 Many people would also consider these as bugs too, but they're actually math rounding errors:
 
 [https://github.com/LLK/scratch-flash/issues/1318 Logarithm issue] — the logarithmic difference between sqrt(2) and 7÷5 and the logarithmic difference between 10÷7 and sqrt(2) are unequal.
