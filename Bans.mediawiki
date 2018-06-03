@@ -1,7 +1,7 @@
 Most users are banned. A ban is permanent.
 
 Ban reasons are usually one of the following:<br>
-1. very stupid (and often ironic; the list of comments that "caused" the ban pretty much looks like spam¹)<br>
+1. very stupid (and often ironic; the list of comments that "caused" the ban pretty much looks like spam¹, not because that user spammed, but because a dump of some good comments has been made)<br>
 2. to bypass a ban on the original account (most of the time the original account is banned for 1.)
 
 This makes Scratch extremely unfair. Worse, other users don't know whether users are banned or not, which leads to some questions the banned users can't answer.
