@@ -6,9 +6,9 @@ Ban reasons are usually one of the following:<br>
 
 This makes Scratch extremely unfair. Worse, other users don't know whether users are banned or not, which leads to some questions the banned users can't answer.
 
-¹ Here's an example of such a list; the comments themselves are completely innocent. (red=irony, bold=clarification)
+¹ Here's an example of such a list; the comments themselves are completely innocent. (underline=irony, bold=clarification)
 
-Your Scratch account has been blocked for <span style="color:#FF0000">disrespectful</span> comments and for going around the block of another account (piotrgrochowski) - Feb. 14, 2018, 9:27 a.m.
+Your Scratch account has been blocked for <u>disrespectful</u> comments and for going around the block of another account (piotrgrochowski) - Feb. 14, 2018, 9:27 a.m.
 
 Please be more respectful when posting on Scratch. Continuing to be disrespectful will cause your account to be blocked. It's important that you read the Community Guidelines. You'll find a link at the bottom of every page. - Scratch Team
 
@@ -25,9 +25,9 @@ Here are some of the comments that led to this message:
 
 Please be more respectful to others when posting on Scratch. Read the Community Guidelines for more information. There's a link at the bottom of every page on Scratch. Thanks! - Scratch Team
 
-Here are some of the comments that <span style="color:#FF0000">led to this message</span>:
+Here are some of the comments that <u>led to this message</u>:
 
 " I hate that you use the cool spelling of Mac - reported. This annoys Windows and/or Linux fans. It's visible in thumbnail and inside code. " '''(self explanatory; original project is [https://scratch.mit.edu/projects/164262256/ here])'''<br>
 - Jan. 14, 2018, 3:48 p.m.
 
-Thanks for the report! We checked it out and <span style="color:#FF0000">couldn’t find anything wrong</span> with the content you reported. Please only report projects, comments, profiles, or studios that are mean or inappropriate. Check out the Community Guidelines (linked at the bottom of every page) for help deciding what is or isn't ok for Scratch. - Jan. 14, 2018, 3:48 p.m.
+Thanks for the report! We checked it out and <u>couldn’t find anything wrong</u> with the content you reported. Please only report projects, comments, profiles, or studios that are mean or inappropriate. Check out the Community Guidelines (linked at the bottom of every page) for help deciding what is or isn't ok for Scratch. - Jan. 14, 2018, 3:48 p.m.
