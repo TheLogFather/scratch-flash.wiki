@@ -8,10 +8,10 @@ Welcome to the scratch-flash wiki! Scratch is known for being buggy. Here are so
 
 [https://github.com/LLK/scratch-flash/issues/1364 Collision bugs in offline] — Collision appears inconsistent in offline Scratch 2.0; moving left to a block makes the player go up, even though there are mechanisms to prevent going inside.
 
-[[Bans|Frequent bans]] — bans are way too frequent (normal people get banned), and permanent.
+[[Bans|Frequent bans]] — bans are way too frequent (many good people get banned), and permanent.
 
 Sometimes '''offline''' Scratch will scream about the file limit.
 
-Many people would also consider these as bugs too, but they're actually math rounding errors:
+Many people would also consider these as bugs too, but they're actually math rounding errors caused by the uncertainty:
 
-[https://github.com/LLK/scratch-flash/issues/1318 Logarithm issue] — the logarithmic difference between sqrt(2) and 7÷5 and the logarithmic difference between 10÷7 and sqrt(2) are unequal.
+[https://github.com/LLK/scratch-flash/issues/1318 Logarithm issue] — the logarithmic difference between sqrt(2) and 7÷5 and the logarithmic difference between 10÷7 and sqrt(2) are unequal. The thing is, when the user inputs a number and it gets stored as a double, the program has no way of knowing that the logarithmic distances are equal. Integer rational arithmetic wouldn't help as the input is irrational.
